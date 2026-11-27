@@ -114,6 +114,8 @@
     <version.com.oracle.database.jdbc>23.26.4.0.0</version.com.oracle.database.jdbc>
     <!-- https://central.sonatype.com/artifact/com.microsoft.sqlserver/mssql-jdbc/versions -->
     <version.com.microsoft.sqlserver>13.6.2.jre11</version.com.microsoft.sqlserver>
+    <!-- https://central.sonatype.com/artifact/com.ibm.db2/jcc/versions -->
+    <version.com.ibm.db2.jcc>12.1.5.0</version.com.ibm.db2.jcc>
   </properties>
 
   <dependencyManagement>
